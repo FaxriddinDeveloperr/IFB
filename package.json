@@ -1,0 +1,41 @@
+{
+  "name": "ibratf-dialer",
+  "version": "1.0.0",
+  "description": "IBRATF Dialer - AI Agent Call Management System",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "npm run start:backend & npm run start:frontend",
+    "start:backend": "cd backend && npm run start:dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:prod": "npm run start:backend:prod & npm run start:frontend:prod",
+    "start:backend:prod": "cd backend && npm run start:prod",
+    "start:frontend:prod": "cd frontend && npm run preview",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && npm run test",
+    "test:frontend": "cd frontend && npm run test",
+    "clean": "rm -rf backend/dist frontend/dist backend/node_modules frontend/node_modules",
+    "dev": "./start.sh"
+  },
+  "keywords": [
+    "dialer",
+    "call-management",
+    "ai-agent",
+    "nestjs",
+    "react",
+    "typescript"
+  ],
+  "author": "IBRATF Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
